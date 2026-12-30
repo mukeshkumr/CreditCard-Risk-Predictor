@@ -278,14 +278,17 @@ dvc pull
 
 The `.env` file stores local configuration. Defaults are shown below:
 
-```env
-MODEL_PATH=artifacts/credit_risk_model.pkl
-THRESHOLD_PATH=artifacts/best_threshold.pkl
-API_HOST=127.0.0.1
-API_PORT=8000
-DEBUG=True
-```
+```.env
+# Optional: Hugging Face model repository
+HF_MODEL_REPO=crash12/creditcard-risk-artifacts
 
+# Optional: Hugging Face access token
+HF_TOKEN=your_huggingface_token
+
+# Optional: Override the saved decision threshold
+DECISION_THRESHOLD=0.5
+
+```
 ### 6. Run the Application
 
 ```bash
